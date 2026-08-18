@@ -20,9 +20,9 @@ A fan-curated visual history tracking the annual Milwaukee Brewers Famous Racing
 | **2023 - 25th Annual** | <img src="2023.jpg" width="300" alt="2023 Shirt"> |
 | **2024 - 26th Annual** | <img src="2024.jpg" width="300" alt="2024 Shirt"> |
 | **2025 - 27th Annual** | <img src="2025.jpg" width="300" alt="2025 Shirt"> |
+| **2026 - 28th Annual** | <img src="2026.jpg" width="300" alt="2026 Shirt"> |
 
 
-*(Continue this list for all the years you have)*
 
 ## About
 I've been running this 5K for the last decade and wanted a place to track these awesome shirts!
